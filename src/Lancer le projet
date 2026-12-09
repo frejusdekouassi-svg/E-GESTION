@@ -1,0 +1,3 @@
+npm install
+npm run dev      # test en local
+npm run build    # génère le dossier dist/ à déployer
