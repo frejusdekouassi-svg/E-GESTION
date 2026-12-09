@@ -1,11 +1,14 @@
-import React, { useState, useEffect, useMemo, useRef } from 'react';
-import {
-  Shield, CheckCircle2, Clock, FileText, Users, BarChart3, Lock, Unlock,
-  Phone, MessageSquare, Mail, MapPin, ArrowRight, ArrowLeft, Plus, Trash2,
-  Download, Send, Eye, AlertTriangle, Award, Briefcase, GraduationCap,
-  Sprout, Calculator, ChevronRight, ChevronDown, Menu, X, CreditCard, Smartphone,
-  Database, Copy, Check, RefreshCw, LogOut, UserCheck, Building2,
-  FileCheck, DollarSign, Sparkles, Calendar, FolderOpen, Search, ExternalLink,
-  Sliders, Info, Layers, UploadCloud, ShieldCheck, Key, FolderTree, Camera,
-  GitBranch, Network
-} from 'lucide-react';
+import React from 'react';
+import './index.css';
+
+export default function App() {
+  return (
+    <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#0f172a', color: 'white', fontFamily: 'sans-serif', textAlign: 'center', padding: 20 }}>
+      <div>
+        <h1 style={{ fontSize: 48, marginBottom: 10 }}>E-GESTION 🎉</h1>
+        <p style={{ fontSize: 20, opacity: 0.8 }}>Ton site est ENFIN en ligne !</p>
+        <p style={{ marginTop: 20, background: '#22c55e', display: 'inline-block', padding: '10px 20px', borderRadius: 10, fontWeight: 'bold' }}>✅ Déploiement réussi</p>
+      </div>
+    </div>
+  );
+}
