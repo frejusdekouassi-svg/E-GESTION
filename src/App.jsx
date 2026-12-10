@@ -27,7 +27,7 @@ const formations = [
 ];
 
 const fondateurs = [
-  { nom: 'KOUASSI FREJUS', role: 'Conseiller Psychologue', init: 'KF', photo: "/frejus.png" },
+  { nom: 'KOUASSI FREJUS', role: 'Conseiller Psychologue', init: 'KF', photo: "/E-GESTION/frejus.png" },
   { nom: 'SOUMAHORO KOROTOUMOU', role: 'Educateur Specialise', init: 'SK', photo: "/E-GESTION/korotoumou.jpg" },
   { nom: 'KONAN MATHURIN', role: 'Docteur en Sciences Agronomique', init: 'KM', photo: "/E-GESTION/mathurin.jpg" },
   { nom: 'KOUAKOU MATHIAS', role: 'Expert Comptable', init: 'KM', photo: "/E-GESTION/mathias.jpg" },
