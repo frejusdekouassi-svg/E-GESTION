@@ -27,10 +27,10 @@ const formations = [
 ];
 
 const fondateurs = [
-  { nom: 'KOUASSI FREJUS', role: 'Conseiller Psychologue', init: 'KF', photo: "/KOUASSI%20FR%C3%89JUS.png" },
-  { nom: 'SOUMAHORO KOROTOUMOU', role: 'Educateur Specialise', init: 'SK', photo: "/Mme%20SOUMAHORO%20DIALLO%20KOROTOUMOU.jpg" },
-  { nom: 'KONAN MATHURIN', role: 'Docteur en Sciences Agronomique', init: 'KM', photo: "/KONAN%20MATHURIN.jpg" },
-  { nom: 'KOUAKOU MATHIAS', role: 'Expert Comptable', init: 'KM', photo: "/KOUAKOU%20MATHIAS.jpg" },
+  { nom: 'KOUASSI FREJUS', role: 'Conseiller Psychologue', init: 'KF', photo: "/frejus.png" },
+  { nom: 'SOUMAHORO KOROTOUMOU', role: 'Educateur Specialise', init: 'SK', photo: "/korotoumou.jpg" },
+  { nom: 'KONAN MATHURIN', role: 'Docteur en Sciences Agronomique', init: 'KM', photo: "/mathurin.jpg" },
+  { nom: 'KOUAKOU MATHIAS', role: 'Expert Comptable', init: 'KM', photo: "/mathias.jpg" },
 ];
 
 function fmt(n) {
