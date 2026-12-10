@@ -291,7 +291,7 @@ export default function App() {
           <button onClick={() => nav('accueil')} style={{ background: view === 'accueil' ? GOLD : 'transparent', color: 'white', border: 'none', padding: '8px 12px', borderRadius: 8, fontWeight: 700, cursor: 'pointer' }}>Accueil</button>
           <button onClick={() => nav('formations')} style={{ background: view === 'formations' ? GOLD : 'transparent', color: 'white', border: 'none', padding: '8px 12px', borderRadius: 8, fontWeight: 700, cursor: 'pointer' }}>Formations</button>
           <button onClick={() => nav('suivi')} style={{ background: view === 'suivi' ? GOLD : 'transparent', color: 'white', border: 'none', padding: '8px 12px', borderRadius: 8, fontWeight: 700, cursor: 'pointer' }}>Suivre mon dossier</button>
-          <button onClick={() => nav('dashboard')} style={{ background: view === 'dashboard' ? GOLD : 'transparent', color: 'white', border: 'none', padding: '8px 12px', borderRadius: 8, fontWeight: 700, cursor: 'pointer' }}>Tableau de bord</button>
+        
           <button onClick={() => nav('partenaires')} style={{ background: view === 'partenaires' ? GOLD : 'transparent', color: 'white', border: 'none', padding: '8px 12px', borderRadius: 8, fontWeight: 700, cursor: 'pointer' }}>Partenaires</button>
           <button onClick={() => nav('fondateurs')} style={{ background: view === 'fondateurs' ? GOLD : 'transparent', color: 'white', border: 'none', padding: '8px 12px', borderRadius: 8, fontWeight: 700, cursor: 'pointer' }}>Fondateurs</button>
           <button onClick={() => { nav('demande'); setStep(1); setSent(false); }} style={btnGold}>Demander un Devis Gratuit</button>
@@ -762,7 +762,12 @@ export default function App() {
         </div>
       )}
 
-      <a href={waGeneral} target="_blank" rel="noreferrer" style={{ position: 'fixed', bottom: 18, right: 18, width: 58, height: 58, borderRadius: '50%', background: '#25D366', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 28, textDecoration: 'none', boxShadow: '0 4px 16px rgba(0,0,0,0.3)', zIndex: 99 }}>W</a>
+         <div style={{ background: NAVY, color: 'white', padding: '20px', textAlign: 'center', fontSize: 13 }}>
+        <p style={{ margin: 0, color: '#D0D8E4' }}>EPF SUITE - EXPERTISE PRO FORMA - Abidjan | contact@epfsuite.pro | +225 07 07 97 97 10 22</p>
+        <p style={{ margin: '6px 0 0', color: '#D0D8E4' }}>Conseiller - Former - Accompagner - Batir ensemble</p>
+        <button onClick={() => nav('dashboard')} style={{ background: 'transparent', color: '#5A6A80', border: 'none', fontSize: 11, cursor: 'pointer', marginTop: 10, textDecoration: 'underline' }}>Espace Pro</button>
+      </div>  
+    <a href={waGeneral} target="_blank" rel="noreferrer" style={{ position: 'fixed', bottom: 18, right: 18, width: 58, height: 58, borderRadius: '50%', background: '#25D366', color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 28, textDecoration: 'none', boxShadow: '0 4px 16px rgba(0,0,0,0.3)', zIndex: 99 }}>W</a>
     </div>
   );
 }
