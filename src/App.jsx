@@ -753,7 +753,7 @@ export default function App() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(210px,1fr))', gap: 14, marginTop: 20 }}>
             {fondateurs.map((f) => (
               <div key={f.nom} style={{ background: 'white', borderRadius: 16, padding: 20, boxShadow: '0 4px 20px rgba(0,0,0,0.08)', textAlign: 'center', borderTop: '4px solid #C9A227' }}>
-                <div style={{ width: 80, height: 80, borderRadius: '50%', background: NAVY, color: GOLD2, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 24, fontWeight: 900, margin: '0 auto' }}>{f.init}</div>
+              <img src={f.photo} alt={f.nom} style={{width:"110px", height:"110px", borderRadius:"50%", objectFit:"cover", border:"4px solid #C9A227", display:"block", margin:"0 auto"}} />
                 <h3 style={{ color: NAVY, fontSize: 15 }}>{f.nom}</h3>
                 <p style={{ color: GOLD, fontWeight: 700, fontSize: 13 }}>{f.role}</p>
               </div>
