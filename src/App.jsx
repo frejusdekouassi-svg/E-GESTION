@@ -299,6 +299,23 @@ export default function App() {
       </div>
 
       {view === 'accueil' && (
+      {/* HERO - BASILIQUE */}
+<div style={{ position: 'relative', height: 520, overflow: 'hidden', borderRadius: 16, marginBottom: 20 }}>
+  <img 
+    src="/E-GESTION/basilique.jpg" 
+    alt="Basilique Notre-Dame de la Paix, Yamoussoukro"
+    style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
+  />
+  <div style={{ position: 'absolute', inset: 0, background: 'rgba(15,42,68,0.60)', display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '0 30px' }}>
+    <h1 style={{ color: 'white', fontSize: 48, margin: 0, lineHeight: 1.1 }}>E-GESTION</h1>
+    <p style={{ color: 'white', fontSize: 22, maxWidth: 600, margin: '15px 0' }}>
+      Votre partenaire pour structurer, former et faire grandir votre organisation.
+    </p>
+    <span style={{ color: GOLD2, fontWeight: 800 }}>
+      Yamoussoukro • Bondoukou • Côte d'Ivoire
+    </span>
+  </div>
+</div>
         <div>
           <div style={{ background: NAVY, color: 'white', textAlign: 'center', padding: '50px 20px 40px' }}>
             <div style={{ color: GOLD2, fontWeight: 800 }}>100% DIGITAL - FORMATIONS - PAIEMENT MOBILE MONEY</div>
