@@ -314,7 +314,6 @@ export default function App() {
       </div>
 
       {view === 'accueil' && (
-      {/* HERO - BASILIQUE */}
 <div style={{ position: 'relative', height: 520, overflow: 'hidden', borderRadius: 16, marginBottom: 20 }}>
   <img 
     src="/E-GESTION/basilique.jpg" 
