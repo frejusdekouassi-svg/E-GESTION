@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import './index.css';
 import Login from './Login'
 import BackOffice from './BackOffice'
+import { supabase } from './supabase'
 const NAVY = '#0A2342';
 const GOLD = '#C9A227';
 const GOLD2 = '#E6C65A';
