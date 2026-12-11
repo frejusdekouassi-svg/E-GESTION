@@ -39,7 +39,13 @@ function fmt(n) {
   return new Intl.NumberFormat('fr-FR').format(n) + ' FCFA';
 }
 
-export default function App() {
+export default function App() {  const [page, setPage] = useState('accueil')
+  const [user, setUser] = useState(null)
+
+  if (page === 'login') {
+    if (user) return <BackOffice user={user} onLogout={async () => { await supabase.auth.signOut(); setUser(null); setPage('accueil') }} />
+    return <Login onLogin={(u) => setUser(u)} />
+  }
   const [view, setView] = useState('accueil');
   const [filtre, setFiltre] = useState('Toutes');
   const [lang, setLang] = useState('FR');
